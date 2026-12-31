@@ -31,6 +31,7 @@ This is an early release and the program is still actively in development, there
 * LEGO The Hobbit
 * LEGO Batman 3: Beyond Gotham (DX11)
 * LEGO Jurassic World (DX11)
+* [LEGO Dimensions](https://github.com/vascon-es/lego-dimensions-pc)
 * LEGO Marvel's Avengers (DX11)
 * LEGO Star Wars: The Force Awakens (DX11)
 * The LEGO Ninjago Movie Video Game (DX11)
@@ -47,7 +48,6 @@ This is an early release and the program is still actively in development, there
 * LEGO Star Wars: The Complete Saga*
 * LEGO Indiana Jones: The Original Adventures*
 * LEGO Batman: The Videogame*
-* LEGO Dimensions
 * LEGO Star Wars: The Skywalker Saga
 * LEGO Batman: Legacy of the Dark Knight
 * Any DX9 variant of a game that has (DX11) next to it's name
